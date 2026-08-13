@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+kuzu_data/
+data/raw/
+results/*.json
+!results/.gitkeep
+.DS_Store
